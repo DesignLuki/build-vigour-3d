@@ -1,7 +1,47 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Build Vigour 3D 使用说明：制作空间场景、接入已有 GLB、交付可部署的数字孪生大屏。"><meta name="theme-color" content="#17231e"><link rel="icon" href="data:,"><link rel="stylesheet" href="site.css"><script src="site.js" defer></script><title>Build Vigour 3D · 数字孪生 Skill 使用手册</title></head><body>
-<header><div class="wrap nav"><a class="brand" href="#top"><i aria-hidden="true">V</i>Build Vigour 3D</a><nav aria-label="主导航"><a href="#routes">使用方式</a><a href="#install">安装</a><a href="https://github.com/DesignLuki/build-vigour-3d">GitHub ↗</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#top"><i aria-hidden="true">V</i>Build Vigour 3D</a><nav aria-label="主导航"><a href="#routes">使用方式</a><a href="#install">安装</a><a href="#prompts">提示词</a><a href="https://github.com/DesignLuki/build-vigour-3d">GitHub ↗</a></nav></div></header>
 <main id="top"><section class="hero wrap"><div class="intro"><p class="eyebrow"><span class="dot"></span> Codex Skill <span class="slash">/</span> v1.0.0</p><h1>Build<br><em>Vigour 3D.</em></h1><h2>三维场景与数字孪生交付</h2><p class="lead">从一张平面图开始制作园区，也能接手已有 GLB。把空间、设备和业务数据连起来，在最终网页中验证每一次点选。</p><div class="actions"><a class="primary" href="./campus/">在线体验</a><a class="textlink" href="https://github.com/DesignLuki/build-vigour-3d/releases/download/v1.0.0/build-vigour-3d-1.0.0.zip">下载 Skill <b aria-hidden="true">↓</b></a><a class="textlink" href="#install">安装与调用 →</a></div></div>
 <figure class="viewer"><div class="frame-head"><span><i aria-hidden="true"></i> 灰模审阅</span><span>冻结布局 · r2</span></div><img id="scene" src="media/hero.png" width="1200" height="724" alt="冻结布局主视角，两栋楼、设备与场地道路"><figcaption><span id="viewlabel" aria-live="polite">固定视角 / 主视</span><div class="view-switch" aria-label="选择灰模截图"><button data-view="hero" aria-pressed="true">主视</button><button data-view="top" aria-pressed="false">俯视</button><button data-view="front" aria-pressed="false">正视</button><button data-view="side" aria-pressed="false">侧视</button></div></figcaption></figure></section>
 <section class="light" id="routes"><div class="wrap"><p class="kicker">WORKFLOWS</p><h2>从你手里的资料开始</h2><div class="routes"><article><h3>制作或修复场景</h3><p>用平面图、照片或现有场景核对楼栋、道路与设备的相对位置。先确认灰模，再投入细化。</p><code>资料 → 灰模 → 场景</code></article><article><h3>接入已有 GLB</h3><p>沿用已验收模型与页面框架。为可点选对象绑定设备 ID，核对设备详情、读数及告警定位。</p><code>模型 → 业务绑定 → 大屏</code></article><article><h3>交付完整大屏</h3><p>从参考资料做到可部署网页。布局确认后贯穿模型与页面，解压交付包后验证实际操作。</p><code>需求 → 场景 → 部署包</code></article></div></div></section>
-<section class="wrap install" id="install"><div><p class="kicker">QUICK START</p><h2>安装与调用</h2><ol><li><a href="https://github.com/DesignLuki/build-vigour-3d/releases/download/v1.0.0/build-vigour-3d-1.0.0.zip">下载并解压 v1.0.0 安装包</a>。</li><li>将包含 <code>SKILL.md</code> 的文件夹放入 <code>~/.codex/skills/</code>。</li><li>打开新的 Codex 会话，输入调用示例或描述自己的需求。</li></ol></div><div class="prompt"><div class="promptbar"><span>调用示例</span><button id="copy" type="button">复制示例</button></div><p id="snippet"><strong>$build-vigour-3d</strong> 我有一个已验收的园区 GLB，请把它接入现有大屏。点击楼栋显示对应设备，点击告警定位回模型。</p><span id="copied" role="status"></span></div></section>
+<section class="wrap install" id="install"><div><p class="kicker">QUICK START</p><h2>安装与调用</h2><ol><li><a href="https://github.com/DesignLuki/build-vigour-3d/releases/download/v1.0.0/build-vigour-3d-1.0.0.zip">下载并解压 v1.0.0 安装包</a>。</li><li>将包含 <code>SKILL.md</code> 的文件夹放入 <code>~/.codex/skills/</code>。</li><li>打开新的 Codex 会话，输入调用示例或描述自己的需求。</li></ol></div><div class="prompt"><div class="promptbar"><span>调用示例</span><button id="copy" data-copy="snippet" type="button">复制示例</button></div><p id="snippet"><strong>$build-vigour-3d</strong> 我有一个已验收的园区 GLB，请把它接入现有大屏。点击楼栋显示对应设备，点击告警定位回模型。</p><span id="copied" role="status"></span></div></section>
+<section id="prompts" class="wrap prompt-library" aria-labelledby="prompts-heading">
+  <h2 id="prompts-heading">场景提示词</h2>
+  <p>下面 5 条可以直接复制到 Codex。把文件名、楼栋名换成你的实际资料，就可以开始。</p>
+  <details open>
+    <summary>1. 从参考图做园区灰模</summary>
+    <p>适合只有平面图、效果图或现场照片的时候。</p>
+    <div class="prompt"><div class="promptbar"><span>Codex</span><button type="button" data-copy="prompt-1" aria-label="复制提示词：从参考图做园区灰模">复制提示词</button></div>
+      <p id="prompt-1"><strong>$build-vigour-3d</strong> 我上传了园区总平面图和两张效果图。楼栋位置、朝向、道路和入口以总平面图为准，立面风格参考效果图。请先给我一份 SPEC，标出哪些尺寸有依据、哪些需要估算。确认后先做可拖动的灰模，让我从俯视和斜视检查布局。这一轮交付到灰模确认。</p><span role="status"></span>
+    </div>
+  </details>
+  <details>
+    <summary>2. 把已有 GLB 接进现有大屏</summary>
+    <p>适合模型已经验收、需要增加设备交互的时候。</p>
+    <div class="prompt"><div class="promptbar"><span>Codex</span><button type="button" data-copy="prompt-2" aria-label="复制提示词：把已有 GLB 接进现有大屏">复制提示词</button></div>
+      <p id="prompt-2"><strong>$build-vigour-3d</strong> 园区模型在 <code>models/campus.glb</code>，布局已经确认。请检查模型里哪些楼栋和设备可以独立点选，沿用当前项目的前端框架接入大屏。先用模拟数据跑通一条验收路径：点击 B 楼显示 B 楼设备，随后点击 A 楼高温告警，镜头、选中框和详情都切到 A 楼。先给我 SPEC，并列出需要我确认的设备映射。</p><span role="status"></span>
+    </div>
+  </details>
+  <details>
+    <summary>3. 从零做到可部署的演示网页</summary>
+    <p>适合准备客户演示或内部汇报的时候。</p>
+    <div class="prompt"><div class="promptbar"><span>Codex</span><button type="button" data-copy="prompt-3" aria-label="复制提示词：从零做到可部署的演示网页">复制提示词</button></div>
+      <p id="prompt-3"><strong>$build-vigour-3d</strong> 我要给园区运维负责人演示“发现告警后，如何找到对应设备”。输入是我上传的总平面图和设备清单，交付物是可部署的网页和源码。先给我 SPEC。确认后先审灰模，再做场景、设备详情和告警定位。最后从解压后的部署包启动网页，实际走完“园区总览 → 告警 → 设备 → 返回总览”，并给我验收记录。</p><span role="status"></span>
+    </div>
+  </details>
+  <details>
+    <summary>4. 精修一个已经发现的问题</summary>
+    <p>适合已有项目，希望控制修改范围的时候。</p>
+    <div class="prompt"><div class="promptbar"><span>Codex</span><button type="button" data-copy="prompt-4" aria-label="复制提示词：精修一个已经发现的问题">复制提示词</button></div>
+      <p id="prompt-4"><strong>$build-vigour-3d</strong> 当前园区主入口道路穿过了 A 楼。请先从俯视和斜视复现问题，保留修复前的对照图。楼栋位置和出入口已经确认，只调整受影响的道路。修完后检查道路与楼栋的净距、主入口到 A 楼的连通性，并用相同机位给我前后对照。</p><span role="status"></span>
+    </div>
+  </details>
+  <details>
+    <summary>5. 用踩坑清单做交付前审查</summary>
+    <p>适合功能已做完、准备演示或发布的时候。</p>
+    <div class="prompt"><div class="promptbar"><span>Codex</span><button type="button" data-copy="prompt-5" aria-label="复制提示词：用踩坑清单做交付前审查">复制提示词</button></div>
+      <p id="prompt-5"><strong>$build-vigour-3d</strong> 请对当前大屏做交付前对抗式审查，从随包的 59 条踩坑记录里选出与本项目相关的检查。重点验证三个场景：两个同名设备会不会串数据；温度缺失会不会被显示成 0；告警定位途中手动切换楼栋，旧镜头会不会抢回来。请从实际网页入口操作，列出通过项、可复现的问题和未验证项。这一轮只做审查。</p><span role="status"></span>
+    </div>
+  </details>
+  <p class="formula">自己写时，最有用的句式是：<strong>“我有【资料】，要交付【成果】，以【依据】为准；最后请通过【一个具体动作】验收。”</strong></p>
+</section>
 <section class="proof"><div class="wrap proof-grid"><div><p class="kicker">VERIFICATION</p><h2>怎么判断交付成功？</h2><p>在本机合成样例中，选中 B 楼后点击 A 楼告警，镜头、选中框和设备详情都回到了 A 楼。浏览器实点能发现结构检查漏掉的业务错绑。</p><a class="textlink" href="https://github.com/DesignLuki/build-vigour-3d/tree/main/verification">查看验收记录 ↗</a></div><div class="numbers"><div><b>17</b><span>灰模模板测试</span></div><div><b>21</b><span>空间回归检查</span></div><a href="https://github.com/DesignLuki/build-vigour-3d/blob/main/build-vigour-3d/references/field-checks.md"><b>59</b><span>离线踩坑检查 ↗</span></a></div></div></section></main><footer><div class="wrap"><span>Build Vigour 3D</span><a href="https://github.com/DesignLuki/build-vigour-3d/releases/tag/v1.0.0">Release v1.0.0 ↗</a></div></footer></body></html>

@@ -9,18 +9,20 @@ for (const button of buttons) {
     viewLabel.textContent = '固定视角 / ' + button.textContent;
   });
 }
-document.querySelector('#copy').addEventListener('click', async () => {
-  const snippet = document.querySelector('#snippet');
-  const status = document.querySelector('#copied');
-  try {
-    await navigator.clipboard.writeText(snippet.textContent);
-    status.textContent = '示例已复制';
-  } catch {
-    const range = document.createRange();
-    range.selectNodeContents(snippet);
-    const selection = window.getSelection();
-    selection.removeAllRanges();
-    selection.addRange(range);
-    status.textContent = '示例已选中，请使用系统复制命令';
-  }
-});
+for (const button of document.querySelectorAll('[data-copy]')) {
+  button.addEventListener('click', async () => {
+    const snippet = document.getElementById(button.dataset.copy);
+    const status = button.closest('.prompt').querySelector('[role="status"]');
+    try {
+      await navigator.clipboard.writeText(snippet.textContent);
+      status.textContent = '已复制到剪贴板';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(snippet);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = '已选中正文，请使用系统复制命令';
+    }
+  });
+}
