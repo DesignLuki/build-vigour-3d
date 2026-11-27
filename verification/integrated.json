@@ -1,0 +1,65 @@
+{
+  "chrome": "158.0.8127.37",
+  "report": [
+    {
+      "responses": [
+        {
+          "path": "/qa/campus/",
+          "status": 200
+        },
+        {
+          "path": "/qa/campus/assets/index-iGZBAa2f.js",
+          "status": 200
+        },
+        {
+          "path": "/qa/campus/model.glb",
+          "status": 200
+        },
+        {
+          "path": "/qa/campus/map.json",
+          "status": 200
+        },
+        {
+          "path": "/qa/campus/business.json",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "steps": [
+        {
+          "name": "click frozen building-a",
+          "expected": "主楼 A\nHVAC-A17\n31.6 °C\n2026-11-27T10:12:00+08:00",
+          "got": "主楼 A\nHVAC-A17\n31.6 °C\n2026-11-27T10:12:00+08:00",
+          "point": {
+            "x": 210,
+            "y": 169
+          }
+        },
+        {
+          "name": "click frozen building-b",
+          "expected": "配套楼 B\nHVAC-B28\n22.8 °C\n2026-11-27T10:12:00+08:00",
+          "got": "配套楼 B\nHVAC-B28\n22.8 °C\n2026-11-27T10:12:00+08:00",
+          "point": {
+            "x": 474,
+            "y": 123
+          }
+        },
+        {
+          "name": "alarm for A after B",
+          "expected": "主楼 A\nHVAC-A17\n31.6 °C\n2026-11-27T10:12:00+08:00",
+          "got": "主楼 A\nHVAC-A17\n31.6 °C\n2026-11-27T10:12:00+08:00"
+        },
+        {
+          "name": "raycast at focused viewport center",
+          "expected": "主楼 A\nHVAC-A17\n31.6 °C\n2026-11-27T10:12:00+08:00",
+          "got": "主楼 A\nHVAC-A17\n31.6 °C\n2026-11-27T10:12:00+08:00",
+          "point": {
+            "x": 320,
+            "y": 200
+          }
+        }
+      ],
+      "result": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openai.local/schemas/threejs-gray-scene/scene-plan.schema.json",
+  "title": "Three.js Gray Scene Plan",
+  "type": "object",
+  "required": ["schemaVersion", "projectId", "units", "upAxis", "status", "revision", "site", "camera", "lighting", "objects"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "projectId": { "type": "string", "pattern": "^[A-Za-z0-9._-]+$" },
+    "title": { "type": "string" },
+    "units": { "const": "m" },
+    "upAxis": { "const": "Z" },
+    "status": { "enum": ["draft", "saved", "under-review", "frozen", "superseded"] },
+    "revision": { "type": "integer", "minimum": 0 },
+    "parentHash": { "type": "string" },
+    "hash": { "type": "string" },
+    "savedAt": { "type": "string", "format": "date-time" },
+    "site": {
+      "type": "object",
+      "required": ["width", "depth", "groundElevation"],
+      "properties": {
+        "width": { "type": "number", "exclusiveMinimum": 0 },
+        "depth": { "type": "number", "exclusiveMinimum": 0 },
+        "groundElevation": { "type": "number" },
+        "gridSize": { "type": "number", "exclusiveMinimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "camera": {
+      "type": "object",
+      "required": ["position", "target", "fov", "near", "far", "presets"],
+      "properties": {
+        "position": { "$ref": "#/$defs/vector3" },
+        "target": { "$ref": "#/$defs/vector3" },
+        "fov": { "type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 180 },
+        "near": { "type": "number", "exclusiveMinimum": 0 },
+        "far": { "type": "number", "exclusiveMinimum": 0 },
+        "presets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "label", "position", "target"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "label": { "type": "string", "minLength": 1 },
+              "position": { "$ref": "#/$defs/vector3" },
+              "target": { "$ref": "#/$defs/vector3" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "lighting": {
+      "type": "object",
+      "required": ["sunDirection", "sunIntensity", "skyColor", "groundColor", "ambientIntensity"],
+      "properties": {
+        "sunDirection": { "$ref": "#/$defs/vector3" },
+        "sunIntensity": { "type": "number", "minimum": 0 },
+        "skyColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "groundColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "ambientIntensity": { "type": "number", "minimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "category", "shape", "position", "dimensions", "yawDeg", "anchor", "sourceStatus"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9._-]+$" },
+          "label": { "type": "string", "minLength": 1 },
+          "category": { "type": "string", "minLength": 1 },
+          "shape": { "enum": ["box", "cylinder"] },
+          "position": { "$ref": "#/$defs/vector3" },
+          "dimensions": { "$ref": "#/$defs/positiveVector3" },
+          "yawDeg": { "type": "number" },
+          "anchor": { "const": "ground-center" },
+          "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+          "locked": { "type": "boolean" },
+          "sourceStatus": { "enum": ["confirmed", "inferred", "unverified"] },
+          "source": { "type": "string" },
+          "notes": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "notes": { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "vector3": {
+      "type": "array",
+      "prefixItems": [{ "type": "number" }, { "type": "number" }, { "type": "number" }],
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "positiveVector3": {
+      "type": "array",
+      "prefixItems": [{ "type": "number", "exclusiveMinimum": 0 }, { "type": "number", "exclusiveMinimum": 0 }, { "type": "number", "exclusiveMinimum": 0 }],
+      "minItems": 3,
+      "maxItems": 3
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,11 @@
+> threejs-gray-scene@1.0.0 test
+> vitest run
+
+
+ RUN  v4.1.11 <test-workspace>
+
+
+ Test Files  2 passed (2)
+      Tests  17 passed (17)
+   Start at  12:22:15
+   Duration  133ms (transform 48ms, setup 0ms, import 79ms, tests 24ms, environment 0ms)

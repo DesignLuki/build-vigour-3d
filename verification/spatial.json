@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "name": "tower_valid",
+      "passed": true,
+      "status": "PASS",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "tower_one_foot_floating",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "FLOATING"
+      ],
+      "actual": [
+        "FLOATING"
+      ]
+    },
+    {
+      "name": "tower_terrain_changed",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "FLOATING"
+      ],
+      "actual": [
+        "FLOATING"
+      ]
+    },
+    {
+      "name": "tower_support_miss",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "SUPPORT_MISS"
+      ],
+      "actual": [
+        "DISCONNECTED_ASSET",
+        "SUPPORT_MISS"
+      ]
+    },
+    {
+      "name": "forged_anchor",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "ANCHOR_OFF_GEOMETRY"
+      ],
+      "actual": [
+        "ANCHOR_OFF_GEOMETRY",
+        "FLOATING"
+      ]
+    },
+    {
+      "name": "floating_group_member",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "DISCONNECTED_ASSET"
+      ],
+      "actual": [
+        "DISCONNECTED_ASSET"
+      ]
+    },
+    {
+      "name": "schools_valid",
+      "passed": true,
+      "status": "PASS",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "schools_glued",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "INTERSECTION_OR_CONTAINMENT",
+        "ENVELOPE_OVERLAP"
+      ],
+      "actual": [
+        "ENVELOPE_OVERLAP",
+        "INTERSECTION_OR_CONTAINMENT"
+      ]
+    },
+    {
+      "name": "flat_base_on_nonflat_terrain_bounds",
+      "passed": true,
+      "status": "PASS",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "terrain_intrudes_inside_building",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "INTERSECTION_OR_CONTAINMENT"
+      ],
+      "actual": [
+        "INTERSECTION_OR_CONTAINMENT"
+      ]
+    },
+    {
+      "name": "roof_overhang_collision",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "INTERSECTION_OR_CONTAINMENT",
+        "ENVELOPE_OVERLAP"
+      ],
+      "actual": [
+        "ENVELOPE_OVERLAP",
+        "INTERSECTION_OR_CONTAINMENT"
+      ]
+    },
+    {
+      "name": "solid_fully_inside",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "INTERSECTION_OR_CONTAINMENT"
+      ],
+      "actual": [
+        "ENVELOPE_OVERLAP",
+        "INTERSECTION_OR_CONTAINMENT"
+      ]
+    },
+    {
+      "name": "uncovered_object",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "UNDECLARED_GEOMETRY"
+      ],
+      "actual": [
+        "UNDECLARED_GEOMETRY"
+      ]
+    },
+    {
+      "name": "support_cycle",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "SUPPORT_CYCLE"
+      ],
+      "actual": [
+        "SUPPORT_CYCLE",
+        "SUPPORT_MISS"
+      ]
+    },
+    {
+      "name": "open_solid",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "OPEN_SOLID"
+      ],
+      "actual": [
+        "OPEN_SOLID"
+      ]
+    },
+    {
+      "name": "city_valid",
+      "passed": true,
+      "status": "PASS",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "city_wrong_depth",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "WORLD_LAYOUT_RELATION"
+      ],
+      "actual": [
+        "WORLD_LAYOUT_RELATION"
+      ]
+    },
+    {
+      "name": "road_blocked",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "KEEPOUT_OCCUPIED"
+      ],
+      "actual": [
+        "ENVELOPE_OVERLAP",
+        "INTERSECTION_OR_CONTAINMENT",
+        "KEEPOUT_OCCUPIED",
+        "WORLD_LAYOUT_RELATION"
+      ]
+    },
+    {
+      "name": "parcel_overflow",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "PARCEL_OVERFLOW"
+      ],
+      "actual": [
+        "PARCEL_OVERFLOW"
+      ]
+    },
+    {
+      "name": "empty_contract",
+      "passed": true,
+      "status": "FAIL",
+      "expected": [
+        "EMPTY_SCOPE"
+      ],
+      "actual": [
+        "EMPTY_SCOPE",
+        "UNDECLARED_GEOMETRY"
+      ]
+    },
+    {
+      "name": "terrain_change_invalidates_revision",
+      "passed": true
+    }
+  ],
+  "not_proven": [
+    "full scene spatial correctness",
+    "reference fidelity",
+    "NVIDIA execution"
+  ]
+}

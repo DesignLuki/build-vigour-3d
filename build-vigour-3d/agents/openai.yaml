@@ -1,0 +1,7 @@
+interface:
+  display_name: "Build Vigour 3D"
+  short_description: "制作真实空间三维场景，将已有模型接入业务大屏，并验证部署交付"
+  default_prompt: "使用 $build-vigour-3d 根据现有资料和目标交付物制作、修复或接入三维场景。"
+
+policy:
+  allow_implicit_invocation: true

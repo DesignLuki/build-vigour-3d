@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-09-17",
+  "python": {
+    "shapely": "2.1.2",
+    "numpy": "2.5.3",
+    "networkx": "3.6.1",
+    "scipy": "1.18.1"
+  },
+  "addons": [
+    {
+      "id": "antlandscape",
+      "version": "0.2.0",
+      "license": "GPL-2.0-or-later",
+      "url": "https://extensions.blender.org/download/sha256:230571bc14c50952f3af99b70fdb365cf0cee503382975dc38149407a5a4c8c0/add-on-antlandscape-v0.2.0.zip",
+      "sha256": "230571bc14c50952f3af99b70fdb365cf0cee503382975dc38149407a5a4c8c0",
+      "extract_subdir": "antlandscape",
+      "tested_operations": [
+        "landscape_add: hetero_terrain"
+      ],
+      "tested_host": "macOS arm64 / Blender 5.2.0"
+    },
+    {
+      "id": "building_tools",
+      "version": "1.0.13",
+      "license": "MIT",
+      "url": "https://github.com/ranjian0/building_tools/releases/download/v1.0.13/building_tools_v1.0.13.zip",
+      "sha256": "8e805d629f87a361d0743967610322655391e3c6e86ec58dd75e26d7a4972c48",
+      "extract_subdir": "",
+      "tested_operations": [
+        "rectangular floorplan",
+        "floors with slabs",
+        "box gable roof",
+        "upper rectangular windows on four elevations",
+        "one closed front door",
+        "closed exterior reopen after openings"
+      ],
+      "tested_host": "macOS arm64 / Blender 5.2.0"
+    },
+    {
+      "id": "sapling_tree_gen",
+      "version": "0.3.7",
+      "license": "GPL-3.0-or-later",
+      "url": "https://extensions.blender.org/download/sha256:27a478262e1c86612a9c3daffe7f4dce2802f5bc2294033462e5adc6d9c0080f/add-on-sapling-tree-gen-v0.3.7.zip",
+      "sha256": "27a478262e1c86612a9c3daffe7f4dce2802f5bc2294033462e5adc6d9c0080f",
+      "extract_subdir": "sapling_tree_gen",
+      "tested_operations": [
+        "small_maple static trees, seeds 11/21/37; curve-to-mesh; leaves; saved blend reopen; GLB export"
+      ],
+      "tested_host": "macOS arm64 / Blender 5.2.0",
+      "not_tested": [
+        "animation",
+        "all presets",
+        "NVIDIA hardware"
+      ]
+    },
+    {
+      "id": "archimesh",
+      "version": "1.2.5",
+      "license": "GPL-2.0-or-later",
+      "url": "https://extensions.blender.org/download/sha256:44745a86dd472e296e06cd45c511e002a1105512a73009cb0018c87611d18d87/add-on-archimesh-v1.2.5.zip",
+      "sha256": "44745a86dd472e296e06cd45c511e002a1105512a73009cb0018c87611d18d87",
+      "extract_subdir": "archimesh",
+      "tested_operations": [
+        "mesh.archimesh_winpanel / prs=4: three-pane flat window, 144 vertices, 108 polygons, four face-material groups; copy geometry, replace shaders with Principled; four archetype kit"
+      ],
+      "tested_host": "macOS arm64 / Blender 5.2.0",
+      "not_tested": [
+        "whole add-on UI",
+        "other presets",
+        "NVIDIA hardware"
+      ]
+    }
+  ],
+  "nvidia": {
+    "status": "not_hardware_tested",
+    "optional_generator": "TRELLIS.2",
+    "source": "https://github.com/microsoft/TRELLIS.2",
+    "official_os": "Linux",
+    "minimum_vram_gb": 24,
+    "recommended_cuda": "12.4",
+    "weights": "https://huggingface.co/microsoft/TRELLIS.2-4B",
+    "automatic_weight_download": false
+  },
+  "node": {
+    "packages": {
+      "@gltf-transform/core": "4.5.0",
+      "@gltf-transform/functions": "4.5.0",
+      "@gltf-transform/extensions": "4.5.0"
+    },
+    "license": "MIT",
+    "minimum_node": "20",
+    "tested_operations": [
+      "static accessor dedup only; reopened numeric/node/material/image invariants"
+    ],
+    "hardware_tested": "macOS arm64"
+  },
+  "asset_provider": {
+    "name": "Poly Haven",
+    "assets_license": "CC0-1.0",
+    "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+    "tested_assets": [
+      "concrete_floor_02: 1k Diffuse/Rough/nor_gl",
+      "kloofendal_48d_partly_cloudy_puresky: 1k HDRI"
+    ],
+    "asset_hash_location": "project-local per-asset manifest; do not bundle all assets in the skill"
+  },
+  "local_construction_adapters": {
+    "revision": "3.1.0-capabilities-r1",
+    "checked_at": "2026-09-23",
+    "tested_host": "macOS arm64 / Blender 5.2.0 / Three.js r180 CPU operations",
+    "files": {
+      "architectural_components.py": "9ab62d338f3ff25c087509842c2704bf979d1344e34cb3a916536a50c250a394",
+      "graded_roads.py": "5d481d3a83df9e272cce8b3a23bd9bc0b4bc39c0d2eaad762fafe34cbb86b5e9",
+      "graded_road_mesh.py": "10f2604e904385316818aa421b5b2b333b61fb1720def4e5829ba1e5429af312",
+      "surface_contracts.py": "c8a704e5060a48786cc47e015a590a2f396c41ae4b1c6030df374510bf0ef95e",
+      "repeated_assets.py": "fcd36348a8c911b402907a934036e000ceede26fce6512a6d0b2f0d93cae7bd6",
+      "instanced_lod.mjs": "6d6ce83a9f7df08b37402a5d8c2291a341a641daaee3d34eefe4e249b8b4a7a8",
+      "lod_policy.mjs": "57009110666360f6f92a24e118820d8058488461e36c02905bf40f09ebea2c93",
+      "building_kit.py": "eee2c3aa6cd57f0a8a73dfd3555d02b53e8946882ef6f186b66fbe39ed018b45"
+    },
+    "passed_cases": {
+      "blender": 26,
+      "alignment": 12,
+      "lod_cpu": 8
+    },
+    "not_tested": [
+      "NVIDIA hardware",
+      "final updated adapter browser visual acceptance",
+      "whole-reference 95% fidelity"
+    ],
+    "evidence_files": {
+      "installed-skill-blender.json": "71d5c6c720984e6393a0122f15bd0c5a1ef0d575631c97869c82bc96f2e4178b",
+      "installed-skill-alignments.json": "bd4f01b0f358382212e9053af430c940edb512b3f046a868f098ecdd0a19ba50",
+      "installed-skill-lod.json": "79a74642b44f27294be0da2fc7f5242e5ef5869ebc6ea6e5eccbf619f1073b0b"
+    }
+  }
+}

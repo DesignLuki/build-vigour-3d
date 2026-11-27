@@ -1,0 +1,46 @@
+{
+  "specSha256": "7fdb465330343029e863ef893ddec4a0ddf2dfa1832ddc752af94c89c98253e4",
+  "layoutHash": "eddee0418c553df4fe47f1ec7489b4d0506d2563f223b599b118ff2a3102d4ce",
+  "layoutFileSha256": "fc8d6e4b633a1f60a21a1f7bac5b92e5ca3a5e3bc9f233bb16ac5c75596da815",
+  "glbSha256": "2fde0d9b36e4f37b8790da760bc96939a0d63ac65abe2311f2f819127f39baa9",
+  "zipSha256": "aad0aafaebb0bdd022e4c48044ff8b0dd871c54707907e6d3662c126a3c5d099",
+  "modelChecks": [
+    {
+      "sceneId": "building-a",
+      "rootId": "root-building-a",
+      "deviceId": "HVAC-A17",
+      "position": [
+        -34.407683505317536,
+        9.667473619077011,
+        0
+      ],
+      "dimensions": [
+        58,
+        34,
+        46
+      ],
+      "yawDeg": -8.0
+    },
+    {
+      "sceneId": "building-b",
+      "rootId": "root-building-b",
+      "deviceId": "HVAC-B28",
+      "position": [
+        48,
+        24,
+        0
+      ],
+      "dimensions": [
+        48,
+        28,
+        28
+      ],
+      "yawDeg": 5.0
+    }
+  ],
+  "cli": {
+    "status": "PASS",
+    "bindings": 2,
+    "pending": []
+  }
+}

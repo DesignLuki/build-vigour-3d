@@ -1,0 +1,107 @@
+{
+  "permissions": "fixture-only",
+  "buildInput": "copy of skill",
+  "events": [
+    {
+      "action": "real canvas drag",
+      "from": [
+        -38,
+        10,
+        0
+      ],
+      "to": [
+        -34.407683505317536,
+        9.667473619077011,
+        0
+      ],
+      "camera": {
+        "position": [
+          149.9999999999999,
+          -179.9999999999999,
+          119.99999999999994
+        ],
+        "target": [
+          0,
+          0,
+          18
+        ],
+        "fov": 42
+      },
+      "coordinates": [
+        522.7749374876245,
+        343.44498175746907,
+        9,
+        3
+      ]
+    },
+    {
+      "action": "real canvas drag",
+      "from": [
+        -34.407683505317536,
+        9.667473619077011,
+        0
+      ],
+      "to": [
+        -33.865322209571374,
+        6.848418731451488,
+        0
+      ],
+      "camera": {
+        "position": [
+          149.9999999999999,
+          -179.9999999999999,
+          119.99999999999994
+        ],
+        "target": [
+          0,
+          0,
+          18
+        ],
+        "fov": 42
+      },
+      "coordinates": [
+        530.8223945913296,
+        346.12746757400157,
+        -6,
+        3
+      ]
+    }
+  ],
+  "httpFailures": [],
+  "consoleErrors": [],
+  "jsErrors": [],
+  "review": {
+    "revision": 1,
+    "hash": "f67b2e8bf16a2b7164ea60134bba5bcb1a3578d453e0e7194a3e2aacc56e4f75"
+  },
+  "frozen": {
+    "revision": 2,
+    "hash": "fd9718dd303222adfd26e9ef3b639e983d0d4073eaf2e44bd91b824784279436",
+    "parentHash": "f67b2e8bf16a2b7164ea60134bba5bcb1a3578d453e0e7194a3e2aacc56e4f75"
+  },
+  "static": {
+    "filename": "gray-scene-example.layout.json",
+    "downloadHash": "7c08516a177d8cb26f5ec8bff8039ed36c1bd88261e23aadd675f814a93fe6d5",
+    "revision": 4,
+    "urls": [
+      "http://127.0.0.1:18647/final/review/",
+      "http://127.0.0.1:18647/final/review/assets/index-r5oOlj_l.js",
+      "http://127.0.0.1:18647/final/review/assets/index-Cf_IdrCc.css",
+      "http://127.0.0.1:18647/final/review/scene-plan.example.json",
+      "http://127.0.0.1:18647/final/review/editor-config.json",
+      "http://127.0.0.1:18647/final/review/",
+      "http://127.0.0.1:18647/final/review/assets/index-r5oOlj_l.js",
+      "http://127.0.0.1:18647/final/review/assets/index-Cf_IdrCc.css",
+      "http://127.0.0.1:18647/final/review/scene-plan.example.json",
+      "http://127.0.0.1:18647/final/review/editor-config.json"
+    ]
+  },
+  "browser": "158.0.8127.37",
+  "outcome": "PASS",
+  "viteNativeLoaderWarnings": [],
+  "faviconHttpRequestOnStatic": false,
+  "templateTestsPassed": 17,
+  "typecheck": "passed",
+  "archivedPackage": "gray-frozen-static.zip",
+  "softwareRendering": "SwiftShader"
+}

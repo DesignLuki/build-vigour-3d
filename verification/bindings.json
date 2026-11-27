@@ -1,0 +1,56 @@
+[
+  {
+    "case": "original-valid",
+    "exit": 0,
+    "expected": 0,
+    "message": "{\"status\":\"PASS\",\"bindings\":2,\"pending\":[]}"
+  },
+  {
+    "case": "changed-valid",
+    "exit": 0,
+    "expected": 0,
+    "message": "{\"status\":\"PASS\",\"bindings\":2,\"pending\":[]}"
+  },
+  {
+    "case": "stale-map",
+    "exit": 1,
+    "expected": 1,
+    "message": "Asset SHA-256 differs from the binding manifest"
+  },
+  {
+    "case": "missing-root",
+    "exit": 1,
+    "expected": 1,
+    "message": "Missing root pump-gone for room-west/left"
+  },
+  {
+    "case": "duplicate-root",
+    "exit": 1,
+    "expected": 1,
+    "message": "Conflicting scene or root: room-west/right, pump-A"
+  },
+  {
+    "case": "duplicate-device",
+    "exit": 1,
+    "expected": 1,
+    "message": "Duplicate device SA-17 at room-west/right"
+  },
+  {
+    "case": "pending-no-reason",
+    "exit": 1,
+    "expected": 1,
+    "message": "Expected a stable nonempty ID for room-west/left.pendingReason"
+  },
+  {
+    "case": "pending",
+    "exit": 2,
+    "expected": 2,
+    "message": "{\"status\":\"PENDING\",\"bindings\":2,\"pending\":[\"room-west/left\"]}"
+  },
+  {
+    "case": "swapped",
+    "exit": 0,
+    "expected": 0,
+    "message": "{\"status\":\"PASS\",\"bindings\":2,\"pending\":[]}"
+  }
+]
