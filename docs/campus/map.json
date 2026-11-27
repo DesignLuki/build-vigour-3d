@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "assetSha256": "2fde0d9b36e4f37b8790da760bc96939a0d63ac65abe2311f2f819127f39baa9", "layoutHash": "eddee0418c553df4fe47f1ec7489b4d0506d2563f223b599b118ff2a3102d4ce", "bindings": [{"sceneId": "building-a", "rootId": "root-building-a", "deviceId": "HVAC-A17"}, {"sceneId": "building-b", "rootId": "root-building-b", "deviceId": "HVAC-B28"}]}

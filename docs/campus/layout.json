@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "projectId": "gray-scene-example",
+  "title": "园区灰模确认",
+  "units": "m",
+  "upAxis": "Z",
+  "status": "frozen",
+  "revision": 2,
+  "site": {
+    "width": 240,
+    "depth": 160,
+    "groundElevation": 0,
+    "gridSize": 10
+  },
+  "camera": {
+    "position": [
+      149.9999999999999,
+      -179.9999999999999,
+      119.99999999999994
+    ],
+    "target": [
+      0,
+      0,
+      18
+    ],
+    "fov": 42,
+    "near": 0.1,
+    "far": 2000,
+    "presets": [
+      {
+        "id": "hero",
+        "label": "主视角",
+        "position": [
+          149.9999999999999,
+          -179.9999999999999,
+          119.99999999999994
+        ],
+        "target": [
+          0,
+          0,
+          18
+        ]
+      },
+      {
+        "id": "top",
+        "label": "俯视",
+        "position": [
+          0,
+          0,
+          260
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "front",
+        "label": "正视",
+        "position": [
+          0,
+          -260,
+          45
+        ],
+        "target": [
+          0,
+          0,
+          22
+        ]
+      },
+      {
+        "id": "side",
+        "label": "侧视",
+        "position": [
+          260,
+          0,
+          45
+        ],
+        "target": [
+          0,
+          0,
+          22
+        ]
+      }
+    ]
+  },
+  "lighting": {
+    "sunDirection": [
+      0.7,
+      -0.8,
+      1.2
+    ],
+    "sunIntensity": 2.4,
+    "skyColor": "#cfe6ff",
+    "groundColor": "#27303c",
+    "ambientIntensity": 1.35
+  },
+  "objects": [
+    {
+      "id": "road-main",
+      "label": "主道路",
+      "category": "road",
+      "shape": "box",
+      "position": [
+        0,
+        -46,
+        0
+      ],
+      "dimensions": [
+        210,
+        18,
+        0.4
+      ],
+      "yawDeg": 0,
+      "anchor": "ground-center",
+      "color": "#526174",
+      "locked": true,
+      "sourceStatus": "confirmed",
+      "source": "approved site plan"
+    },
+    {
+      "id": "building-a",
+      "label": "主楼 A",
+      "category": "hero-building",
+      "shape": "box",
+      "position": [
+        -34.407683505317536,
+        9.667473619077011,
+        0
+      ],
+      "dimensions": [
+        58,
+        34,
+        46
+      ],
+      "yawDeg": -8,
+      "anchor": "ground-center",
+      "color": "#aeb8c4",
+      "locked": false,
+      "sourceStatus": "confirmed",
+      "source": "reference image + plan dimensions"
+    },
+    {
+      "id": "building-b",
+      "label": "配套楼 B",
+      "category": "context-building",
+      "shape": "box",
+      "position": [
+        48,
+        24,
+        0
+      ],
+      "dimensions": [
+        48,
+        28,
+        28
+      ],
+      "yawDeg": 5,
+      "anchor": "ground-center",
+      "color": "#8697a8",
+      "locked": false,
+      "sourceStatus": "inferred",
+      "source": "single image depth inference"
+    },
+    {
+      "id": "tank-c",
+      "label": "圆形构筑物 C",
+      "category": "equipment",
+      "shape": "cylinder",
+      "position": [
+        72,
+        -18,
+        0
+      ],
+      "dimensions": [
+        20,
+        20,
+        18
+      ],
+      "yawDeg": 0,
+      "anchor": "ground-center",
+      "color": "#6f96a8",
+      "locked": false,
+      "sourceStatus": "unverified",
+      "source": "visual placeholder"
+    }
+  ],
+  "notes": [
+    "灰模只确认空间、体量、主相机和初步明暗关系。",
+    "building-b 的纵深属于推断，需用户确认。"
+  ],
+  "savedAt": "2026-11-27T04:17:27.612Z",
+  "hash": "eddee0418c553df4fe47f1ec7489b4d0506d2563f223b599b118ff2a3102d4ce",
+  "parentHash": "2b90ef5a9ec0e238a08954e5139b80e88a3747bfebb61cf880fb038196fa6a0f"
+}

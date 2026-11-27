@@ -2,7 +2,7 @@
 
 一个用于制作、修复和交付 3D 数字孪生的 Codex skill。支持建筑、园区、机房等真实空间，也支持把已有 GLB 接入业务大屏。
 
-**[查看中文说明与灰模四视图](https://designluki.github.io/build-vigour-3d/)** · [下载 v1.0.0 安装包](https://github.com/DesignLuki/build-vigour-3d/releases/download/v1.0.0/build-vigour-3d-1.0.0.zip)
+**[查看中文说明与灰模四视图](https://designluki.github.io/build-vigour-3d/)** · [在线体验园区 Demo](https://designluki.github.io/build-vigour-3d/campus/) · [下载 v1.0.0 安装包](https://github.com/DesignLuki/build-vigour-3d/releases/download/v1.0.0/build-vigour-3d-1.0.0.zip)
 
 ## 安装与调用
 

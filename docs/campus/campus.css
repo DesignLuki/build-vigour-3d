@@ -1,0 +1,14 @@
+.campus { padding-block: clamp(28px, 5vw, 68px); }
+.campus h1 { font: 700 clamp(32px, 5vw, 60px)/1.2 'Inter', 'PingFang SC', sans-serif; letter-spacing: -.045em; margin-bottom: 12px; }
+.campus .lead { max-width: 60em; }
+.monitor { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(220px, 1fr); border: 1px solid #526559; border-radius: 10px; overflow: hidden; background: #202f28; }
+.map { min-width: 0; align-self: start; }
+.map canvas { display: block; width: 100% !important; height: auto !important; aspect-ratio: 8/5; cursor: pointer; }
+.campus aside { padding: clamp(16px, 2.5vw, 34px); }
+.campus aside h2 { margin: 0 0 12px; font-size: 18px; letter-spacing: normal; }
+.campus output { display: block; white-space: pre-line; font-variant-numeric: tabular-nums; color: #d2e2d5; margin-bottom: 24px; min-height: 5em; overflow-wrap: anywhere; }
+.campus button { padding: 7px 13px; border-radius: 4px; border: 1px solid #708576; background: #203429; color: #f2f6f0; }
+#alarms button { background: #462f20; border-color: #b9895f; color: #ffdbb7; }
+.campus .more { font-size: 14px; color: #bfcfc1; margin-top: 20px; }
+.more a { color: #c2f58e; text-decoration: underline; }
+@media(max-width: 720px) { .monitor { grid-template-columns: 1fr; } }
